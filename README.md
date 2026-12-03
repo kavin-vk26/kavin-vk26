@@ -1,77 +1,68 @@
 
-<h1 align="center">Hey, I'm Kavin 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  Software Engineer | Backend Development | AI & ML
-</h3>
+# Kavin V.K.
 
-<p align="center">
-  Building scalable applications, exploring intelligent systems,
-  and turning ideas into practical software.
-</p>
+### Software Engineer · Backend Development · AI/ML
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/itzmekavinvk26">
-    LinkedIn
-  </a> •
-  <a href="https://leetcode.com/u/vkkavin2006">
-    LeetCode
-  </a> •
-  <a href="https://github.com/kavin-vk26">
-    GitHub
-  </a>
-</p>
+Building reliable software, exploring intelligent systems, and solving practical engineering problems.
+
+[LinkedIn](https://www.linkedin.com/in/itzmekavinvk26) · [LeetCode](https://leetcode.com/u/vkkavin2006) · [GitHub](https://github.com/kavin-vk26)
+
+</div>
 
 ---
 
-### 👨‍💻 About Me
+## About
 
-- 🎓 Final-year B.E. Computer Science student at CIT, Coimbatore.
-- 💻 Interested in Software Engineering and Backend Development.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- ⚙️ Building applications using Java, Python and modern backend technologies.
-- 🧠 Strengthening problem-solving and Data Structures & Algorithms.
-- 🚀 Interested in building products that solve real-world problems.
+I'm a Computer Science and Engineering student at Coimbatore Institute of Technology, interested in software engineering, backend systems, and applied AI.
 
-### 🛠️ Tech Stack
+- Currently strengthening my skills in backend engineering and system design.
+- Working with Java, Python, C, and modern backend technologies.
+- Interested in scalable applications, APIs, and intelligent software.
+- Focused on writing clean, maintainable code and continuously improving my problem-solving skills.
 
-**Languages**
+## Technical Skills
 
-Java • Python • C • C++
+| Category | Technologies |
+|---|---|
+| Languages | Java, Python, C, C++ |
+| Backend | Node.js, Express.js, FastAPI |
+| APIs | REST APIs |
+| Databases | PostgreSQL, MySQL |
+| Tools | Git, GitHub, VS Code, Jupyter |
+| Core CS | DSA, OOP, DBMS, OS, Computer Networks |
 
-**Backend Development**
+## Selected Projects
 
-Node.js • Express.js • FastAPI • REST APIs
+### NeuralCare
+AI-focused software project.
 
-**Database**
+[Repository](https://github.com/kavin-vk26/NeuralCare)
 
-PostgreSQL • MySQL • MongoDB
+### GreenBid
+Software application focused on a real-world problem.
 
-**Tools & Technologies**
+[Repository](https://github.com/kavin-vk26/GreenBid)
 
-Git • GitHub • VS Code • Jupyter Notebook
+### Smart Meal Selection with Secure Verification
+Java-based application for secure meal-token booking and user authentication.
 
-### 🚀 Featured Projects
+[Repository](https://github.com/kavin-vk26/Smart_meal_selection_with_secure_verification)
 
-Explore my repositories to see what I'm building.
+### Rock vs Mine Prediction
+Machine learning classification project using Python.
 
-- **NeuralCare** – AI-based project.
-- **GreenBid** – Software project.
-- **Smart Meal Selection** – Java-based application with secure verification.
-- **Rock vs Mine Prediction** – Machine Learning classification project.
+[Repository](https://github.com/kavin-vk26/rock_vs_mine_prediction)
 
-### 📊 GitHub Statistics
+## GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kavin-vk26&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavin-vk26&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+I actively use GitHub to build projects, experiment with technologies, and improve my engineering skills.
 
-### 🤝 Let's Connect
+---
 
-I'm always interested in collaborating on interesting
-software engineering, backend and AI projects.
+<div align="center">
 
-<p align="center">
-  <b>Building. Learning. Improving. 🚀</b>
-</p>
+**Always learning. Always building.**
+
+</div>
