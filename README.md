@@ -101,13 +101,10 @@ Machine learning classification using Python.
 
 ---
 
-### GitHub Activity
+### 🤝 Let's Connect
 
-<div align="center">
-
-![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=kavin-vk26&theme=github-compact&hide_border=true&area=true)
-
-</div>
+I'm always interested in collaborating on interesting
+software engineering, backend and AI projects.
 
 ---
 
