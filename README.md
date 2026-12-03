@@ -1,63 +1,113 @@
 
 <div align="center">
 
-# Kavin V.K.
+# KAVIN V K
 
-### Software Engineer · Backend Development · AI/ML
+**Software Engineer | Backend Development | AI/ML**
 
-Building reliable software, exploring intelligent systems, and solving practical engineering problems.
+Building reliable software, exploring intelligent systems, and solving real-world problems.
 
-[LinkedIn](https://www.linkedin.com/in/itzmekavinvk26) · [LeetCode](https://leetcode.com/u/vkkavin2006) · [GitHub](https://github.com/kavin-vk26)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/itzmekavinvk26)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/vkkavin2006)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/kavin-vk26)
 
 </div>
 
 ---
 
-## About
+### About Me
 
-I'm a Computer Science and Engineering student at Coimbatore Institute of Technology, interested in software engineering, backend systems, and applied AI.
+Computer Science and Engineering student at **Coimbatore Institute of Technology**, interested in software engineering, backend systems, and applied AI.
 
-- Currently strengthening my skills in backend engineering and system design.
+- Developing backend applications and REST APIs.
+- Exploring scalable software architectures and system design.
 - Working with Java, Python, C, and modern backend technologies.
-- Interested in scalable applications, APIs, and intelligent software.
-- Focused on writing clean, maintainable code and continuously improving my problem-solving skills.
+- Focused on clean code, problem-solving, and continuous learning.
 
-## Technical Skills
+### Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Languages | Java, Python, C, C++ |
-| Backend | Node.js, Express.js, FastAPI |
-| APIs | REST APIs |
-| Databases | PostgreSQL, MySQL |
-| Tools | Git, GitHub, VS Code, Jupyter |
-| Core CS | DSA, OOP, DBMS, OS, Computer Networks |
+**Languages**
 
-## Selected Projects
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-### NeuralCare
+**Backend & APIs**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-64748B?style=flat-square)
+
+**Databases & Tools**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+**Core Concepts**
+
+Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks
+
+---
+
+### Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### NeuralCare
+
 AI-focused software project.
 
-[Repository](https://github.com/kavin-vk26/NeuralCare)
+[View Repository →](https://github.com/kavin-vk26/NeuralCare)
 
-### GreenBid
-Software application focused on a real-world problem.
+</td>
+<td width="50%" valign="top">
 
-[Repository](https://github.com/kavin-vk26/GreenBid)
+#### GreenBid
 
-### Smart Meal Selection with Secure Verification
-Java-based application for secure meal-token booking and user authentication.
+Software application addressing a real-world problem.
 
-[Repository](https://github.com/kavin-vk26/Smart_meal_selection_with_secure_verification)
+[View Repository →](https://github.com/kavin-vk26/GreenBid)
 
-### Rock vs Mine Prediction
-Machine learning classification project using Python.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[Repository](https://github.com/kavin-vk26/rock_vs_mine_prediction)
+#### Smart Meal Selection
 
-## GitHub Activity
+Secure meal-token booking and verification application.
 
-I actively use GitHub to build projects, experiment with technologies, and improve my engineering skills.
+[View Repository →](https://github.com/kavin-vk26/Smart_meal_selection_with_secure_verification)
+
+</td>
+<td width="50%" valign="top">
+
+#### Rock vs Mine Prediction
+
+Machine learning classification using Python.
+
+[View Repository →](https://github.com/kavin-vk26/rock_vs_mine_prediction)
+
+</td>
+</tr>
+</table>
+
+---
+
+### GitHub Activity
+
+<div align="center">
+
+![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=kavin-vk26&theme=github-compact&hide_border=true&area=true)
+
+</div>
 
 ---
 
